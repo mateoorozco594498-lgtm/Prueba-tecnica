@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "rbZmuAnbX2M=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\57312\\PruebaTecnica\\PruebaTecnica.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\57312\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.3\\microsoft.aspnetcore.app.internal.assets.10.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

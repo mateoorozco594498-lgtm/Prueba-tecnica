@@ -1,0 +1,33 @@
+﻿@page "/"
+@rendermode InteractiveServer
+
+<h1>Saludo</h1>
+
+<input @bind="nombre" @bind:event="oninput" placeholder="Ingresa tu nombre" />
+
+<button @onclick="Saludar">Saludar</button>
+
+@if (!string.IsNullOrEmpty(mensaje))
+{
+    <p style="color:@color">@mensaje</p>
+}
+
+@code {
+    string nombre = "";
+    string mensaje = "";
+    string color = "black";
+
+    void Saludar()
+    {
+        if (string.IsNullOrWhiteSpace(nombre))
+        {
+            mensaje = "El nombre no puede estar vacío";
+            color = "red";
+        }
+        else
+        {
+            mensaje = $"Hola, {nombre}";
+            color = "green";
+        }
+    }
+}
